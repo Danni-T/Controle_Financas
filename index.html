@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle pessoal de finanças</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">  
+
+        <h1>Controle Pessoal de finanças</h1>
+
+        
+        <h2>Salário</h2>
+        <label for="salario">Salário:</label>
+        <input type="number" id="salario">
+        <button id="btnSalvarSalario">Salvar Salário</button>
+
+        <br><br><hr><br>
+
+        
+        <h2>Despesas mensais</h2>
+
+        <form id="formcadastro">
+            <label for="nome">Despesa:</label>
+            <input type="text" id="nome" required>
+            <br><br>
+
+            <label for="data">Data:</label>
+            <input type="date" id="data" required>
+            <br><br>
+
+            <label for="valor">Valor:</label>
+            <input type="number" id="valor" required>
+            <br><br>
+
+            <button type="submit">Cadastrar despesa</button>
+        </form>
+
+        <h2>Listagem Financeira</h2>
+        <ul id="output"></ul>
+
+        <button id="btnResumo">Mostrar Resumo</button>
+
+        <div id="caixa-resumo" style="display:none;">
+            <p id="resumo-salario"></p>
+            <p id="resumo-total"></p>
+            <p id="resumo-saldo"></p>
+        </div>
+
+        <div class="botoes-limpeza">
+    <button onclick="limparLista()">Limpar Lista</button>
+    <button onclick="limparResumo()">Limpar Resumo</button>
+    <button onclick="limparDespesas()">Limpar Despesas</button>
+</div>
+
+
+    </div> 
+
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
